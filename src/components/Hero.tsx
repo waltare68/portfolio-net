@@ -27,21 +27,23 @@ export const Hero = () => {
             <Mail className="group-hover:scale-110 transition-transform" />
             Get In Touch
           </Button>
-          <Button variant="professional" size="lg">
-            <Download />
-            Download Resume
-          </Button>
+          <a href="https://drive.google.com/file/d/1Sx3J8J2jIUv3iYtXSbsvicQ8MQo3pwX8/view" target="_blank" rel="noopener noreferrer">
+            <Button variant="professional" size="lg">
+              <Download />
+              Download Resume
+            </Button>
+          </a>
         </div>
 
         <div className="flex justify-center gap-6">
           <a 
-            href="#" 
+            href="https://github.com/waltare68/" 
             className="text-muted-foreground hover:text-primary transition-smooth hover:scale-110 transform"
           >
             <Github className="w-6 h-6" />
           </a>
           <a 
-            href="#" 
+            href="https://www.linkedin.com/in/walter-mnjala01/" 
             className="text-muted-foreground hover:text-primary transition-smooth hover:scale-110 transform"
           >
             <Linkedin className="w-6 h-6" />
